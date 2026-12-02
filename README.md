@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Interesting links December 01 - Cat Butts](https://christianheilmann.com/2026/12/01/interesting-links-december-1/)
 - [Devrel is more journalism than marketing - hire accordingly](https://christianheilmann.com/2026/11/29/devrel-is-more-journalism-than-marketing/)
 - [Getting interviewed on the Geekyants AI thoughtmakers podcast](https://christianheilmann.com/2026/11/27/i-got-on-the-AI-thoughtleader-podcast/)
-- [Avoiding the AIceberg - How blindly trusting tech hurts us all](https://christianheilmann.com/2026/11/19/avoiding-the-aiceberg/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
