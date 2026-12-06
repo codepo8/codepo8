@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
-- [Interesting links December 04 -](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
+- [Interesting links December 04 - Ich bin sauce](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
 - [Interesting links December 03 - Paddington Marginton](https://christianheilmann.com/2026/12/03/interesting-links-december-3/)
-- [Interesting links December 02 - Pull request denied](https://christianheilmann.com/2026/12/02/interesting-links-december-2/)
+- [Interesting links December 05 - Reading vs. Understanding](https://christianheilmann.com/2026/12/05/interesting-links-december-5/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
