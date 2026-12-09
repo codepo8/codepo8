@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Interesting links December 08 - Never hurt the shareholder](https://christianheilmann.com/2026/12/08/interesting-links-december-8/)
 - [Interesting links December 07 - Resistance is futile](https://christianheilmann.com/2026/12/07/interesting-links-december-7/)
 - [Interesting links December 06 - Skip the latte](https://christianheilmann.com/2026/12/06/interesting-links-december-6/)
-- [Interesting links December 04 - Ich bin sauce](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
