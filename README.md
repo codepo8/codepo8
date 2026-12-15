@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Interesting links December 14 - Make Orwell Fiction Again](https://christianheilmann.com/2026/12/14/interesting-links-december-14/)
 - [Interesting links December 13 - Inflight simulator](https://christianheilmann.com/2026/12/13/interesting-links-december-13/)
 - [Interesting links December 12 - CSS Golf and shadow fleet tracking](https://christianheilmann.com/2026/12/12/interesting-links-december-12/)
-- [Interesting links December 11 - The little drama boy](https://christianheilmann.com/2026/12/11/interesting-links-december-11/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
