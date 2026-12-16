@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
-- [Interesting links December 14 - Make Orwell Fiction Again](https://christianheilmann.com/2026/12/14/interesting-links-december-14/)
-- [Interesting links December 13 - Inflight simulator](https://christianheilmann.com/2026/12/13/interesting-links-december-13/)
-- [Interesting links December 12 - CSS Golf and shadow fleet tracking](https://christianheilmann.com/2026/12/12/interesting-links-december-12/)
+- [Interesting links December 16 - Buffy says no to old people](https://christianheilmann.com/2026/12/16/interesting-links-december-16/)
+- [Call for speakers open for WeAreDevelopers World Congresses 2027](https://christianheilmann.com/2026/12/16/cfp-open-for-wearedevelopers-world-congress/)
+- [Interesting links December 15 - hold on to your butts](https://christianheilmann.com/2026/12/15/interesting-links-december-15/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
