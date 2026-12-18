@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Interesting links December 18 - Electrolytes, it is what plants crave](https://christianheilmann.com/2026/12/18/interesting-links-december-18/)
+- [Interesting links December 17 - Agents are gamers](https://christianheilmann.com/2026/12/17/interesting-links-december-17/)
 - [Interesting links December 16 - Buffy says no to old people](https://christianheilmann.com/2026/12/16/interesting-links-december-16/)
-- [Call for speakers open for WeAreDevelopers World Congresses 2027](https://christianheilmann.com/2026/12/16/cfp-open-for-wearedevelopers-world-congress/)
-- [Interesting links December 15 - hold on to your butts](https://christianheilmann.com/2026/12/15/interesting-links-december-15/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
