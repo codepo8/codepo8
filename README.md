@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Interesting links December 22 - Why does that star shine brighter?](https://christianheilmann.com/2026/12/22/interesting-links-december-22/)
+- [Interesting links December 21 - can you tell what it is yet?](https://christianheilmann.com/2026/12/21/interesting-links-december-21/)
 - [Interesting links December 20 - Charcuteries Chalets](https://christianheilmann.com/2026/12/20/interesting-links-december-20/)
-- [Interesting links December 19 - No more punny business](https://christianheilmann.com/2026/12/19/interesting-links-december-19/)
-- [Interesting links December 18 - Electrolytes, it is what plants crave](https://christianheilmann.com/2026/12/18/interesting-links-december-18/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
