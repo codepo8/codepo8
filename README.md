@@ -11,9 +11,9 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
-- [Interesting links December 22 - Why does that star shine brighter?](https://christianheilmann.com/2026/12/22/interesting-links-december-22/)
-- [Interesting links December 21 - can you tell what it is yet?](https://christianheilmann.com/2026/12/21/interesting-links-december-21/)
-- [Interesting links December 20 - Charcuteries Chalets](https://christianheilmann.com/2026/12/20/interesting-links-december-20/)
+- [Interesting links December 24 - Dinos with a bandsaw](https://christianheilmann.com/2026/12/24/interesting-links-december-24/)
+- [Interesting links December 23 - Cat passwords and rockstars](https://christianheilmann.com/2026/12/23/interesting-links-december-23/)
+- [Only losers learn a programming language in times of AI](https://christianheilmann.com/2026/12/22/only-losers-learn-a-programming-language-in-times-of-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codepo8&layout=compact&hide=html" alt="codepo8" /></p>
